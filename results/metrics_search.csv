@@ -1,0 +1,21 @@
+query,pure_P@10,hybrid_P@10,hybrid_found
+black casual shoes for men,0.3,0.9,10
+white sports shoes for women,0.2,1.0,2
+brown leather formal shoes,1.0,1.0,10
+blue jeans for women,0.8,0.9,10
+blue jeans for men,0.9,1.0,10
+black t-shirt for men,0.5,1.0,4
+white shirt for men,0.1,0.5,4
+pink top for women,0.1,0.4,5
+red kurta for women,0.3,0.6666666666666666,3
+black handbag,0.9,0.9,10
+brown leather wallet for men,1.0,1.0,10
+black belt for men,0.9,1.0,10
+silver watch for men,0.1,0.2,10
+black sunglasses,0.8,0.7,10
+black backpack,0.7,1.0,10
+brown sandals for men,0.7,0.8888888888888888,9
+black heels for women,0.9,1.0,10
+white socks,0.9,1.0,10
+blue flip flops,0.6,0.6666666666666666,9
+navy blue casual shirt for men,0.5,0.6,10

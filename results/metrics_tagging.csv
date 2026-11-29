@@ -1,0 +1,17 @@
+run,field,accuracy,macro_f1
+A2,article_type,0.77,0.756
+A2,gender,0.95,0.869
+A2,base_colour,0.72,0.379
+A2,usage,0.88,0.791
+A3,article_type,0.76,0.742
+A3,gender,0.94,0.801
+A3,base_colour,0.74,0.43
+A3,usage,0.83,0.754
+A4,article_type,0.854,0.848
+A4,gender,0.924,0.782
+A4,base_colour,0.739,0.494
+A4,usage,0.83,0.607
+CLIP,article_type,0.75,0.733
+CLIP,gender,0.624,0.375
+CLIP,base_colour,0.357,0.205
+CLIP,usage,0.357,0.321

@@ -1,0 +1,170 @@
+request,expected,tool_called,n_searches,filters_used,relevant,n_shown,invented,invented_ids,answer,pass
+Show me casual white sneakers for women,"{'article_type': 'Casual Shoes', 'colour': 'white', 'gender': 'Women'}",True,3,"[{'query': 'white casual sneakers women', 'gender': 'Women', 'colour': 'white', 'usage': 'Casual', 'article_type': 'Sports Shoes'}, {'query': 'white casual shoes sneakers', 'gender': 'Women', 'colour': 'white', 'usage': 'Casual', 'article_type': ''}, {'query': 'white casual shoes', 'gender': 'Women', 'colour': 'white', 'usage': '', 'article_type': 'Casual Shoes'}]",0.0,3,0,[],"Voici quelques chaussures et baskets blanches décontractées qui pourraient vous plaire :
+
+1. **ID 15231** : Baskets montantes décontractées blanches avec des rayures noires, parfaites pour un look streetwear.
+2. **ID 7046** : Chaussures décontractées confortables en toile blanche, idéales pour un usage quotidien.
+3. **ID 33688** : Chaussures décontractées blanches de style slip-on pour femmes.
+
+*(Note : les prix, les tailles et les stocks ne sont pas disponibles.)*",False
+I need a black backpack,"{'article_type': 'Backpacks', 'colour': 'black'}",True,1,"[{'query': 'black backpack', 'gender': '', 'colour': 'black', 'usage': '', 'article_type': 'Backpacks'}]",6.0,6,0,[],"Here are some black backpacks you might like:
+
+1. **Product ID: 8524** – A sporty black backpack, perfect for active days or workouts.
+2. **Product ID: 35204** – A versatile casual black backpack for everyday use.
+3. **Product ID: 22654** – A sleek casual black backpack with a clean design.
+4. **Product ID: 4585** – A classic daily-use casual black backpack.
+5. **Product ID: 32867** – A stylish and practical casual black backpack.
+6. **Product ID: 7111** – A durable sports backpack in black.",True
+Blue jeans for men,"{'article_type': 'Jeans', 'colour': 'blue', 'gender': 'Men'}",True,1,"[{'query': 'blue jeans for men', 'gender': 'Men', 'colour': 'blue', 'usage': '', 'article_type': 'Jeans'}]",6.0,6,0,[],"Voici plusieurs options de jeans bleus pour hommes :
+
+1. **Produit ID 9189** - Un jean bleu classique et polyvalent pour un look casual du quotidien.
+2. **Produit ID 16518** - Un jean bleu confortable avec une coupe idéale pour toutes vos sorties décontractées.
+3. **Produit ID 9168** - Un jean bleu au style intemporel, facile à associer avec vos t-shirts et chemises.
+4. **Produit ID 30411** - Un jean bleu tendance, parfait pour compléter votre garde-robe décontractée.
+5. **Produit ID 48393** - Un jean bleu moderne et stylé pour un usage quotidien.
+6. **Produit ID 24199** - Un jean bleu confortable conçu pour un look casual et soigné.",True
+A watch for women,"{'article_type': 'Watches', 'gender': 'Women'}",True,1,"[{'query': 'watch', 'gender': 'Women', 'colour': '', 'usage': '', 'article_type': ''}]",6.0,6,0,[],"Voici quelques belles montres pour femmes disponibles dans notre catalogue :
+
+1. **ID 17435** - Une montre élégante en argent, parfaite pour un usage quotidien.
+2. **ID 30049** - Une montre grise au design moderne et décontracté.
+3. **ID 39371** - Une montre bleue élégante qui ajoute une touche de couleur à votre poignet.
+4. **ID 19291** - Une montre noire classique et intemporelle.
+5. **ID 29506** - Une montre blanche lumineuse et épurée.
+6. **ID 50392** - Une autre variante chic en argent pour toutes vos tenues.
+
+*(Note : Nous n'avons pas d'informations sur les prix, les tailles ou les stocks.)* 
+
+Souhaitez-vous des détails sur l'une de ces montres (ID) ?",True
+Brown leather belt for men,"{'article_type': 'Belts', 'colour': 'brown', 'gender': 'Men'}",True,1,"[{'query': 'brown leather belt men', 'gender': 'Men', 'colour': 'brown', 'usage': 'Casual', 'article_type': 'Belts'}]",5.0,6,0,[],"Voici quelques ceintures en cuir marron pour homme disponibles dans notre catalogue :
+
+1. **ID 19508** - Ceinture marron classique idéale pour le quotidien.
+2. **ID 28589** - Ceinture en cuir marron au design élégant et décontracté.
+3. **ID 25756** - Ceinture marron robuste avec une belle finition texturée.
+4. **ID 37994** - Ceinture marron polyvalente qui s'associe facilement avec un jean.
+5. **ID 46066** - Ceinture couleur tan (marron clair) pour un style lumineux.
+6. **ID 41528** - Ceinture tan élégante parfaite pour un look casual soigné.",True
+Sunglasses for men,"{'article_type': 'Sunglasses', 'gender': 'Men'}",True,1,"[{'query': 'sunglasses men', 'gender': 'Men', 'colour': '', 'usage': '', 'article_type': 'Sunglasses'}]",6.0,6,0,[],"Voici une sélection de lunettes de soleil pour hommes :
+
+1. **ID 17310** - Lunettes de soleil grises au style casual, idéales pour un usage quotidien.
+2. **ID 28360** - Lunettes de soleil marron pour hommes, look classique et décontracté.
+3. **ID 8625** - Lunettes de soleil noires pour hommes, intemporelles et faciles à porter.
+4. **ID 49674** - Lunettes de soleil grises pour hommes, design moderne et élégant.
+5. **ID 51717** - Lunettes de soleil noires unisexes, polyvalentes et tendance.
+6. **ID 23715** - Lunettes de soleil dorées unisexes, pour une touche sophistiquée.",True
+Red top for a woman,"{'article_type': 'Tops', 'colour': 'red', 'gender': 'Women'}",True,1,"[{'query': 'red top for women', 'gender': 'Women', 'colour': 'red', 'usage': 'Casual', 'article_type': ''}]",5.0,6,0,[],"Voici quelques hauts rouges pour femme disponibles dans notre catalogue :
+
+- **ID 40400** : Un élégant top rouge décontracté.
+- **ID 34594** : Un haut rouge stylé et confortable.
+- **ID 44642** : Un autre modèle de top rouge idéal pour le quotidien.
+- **ID 19607** : Un t-shirt rouge classique et polyvalent.
+- **ID 11381** : Un haut dans des tons bordeaux/marron chaleureux.
+- **ID 32384** : Un t-shirt rouge sportif et décontracté.
+
+*(Remarque : les prix, les tailles et les stocks ne sont pas disponibles.)*",True
+"Sports shoes for running, men","{'article_type': 'Sports Shoes', 'gender': 'Men'}",True,1,"[{'query': 'running sports shoes', 'gender': 'Men', 'colour': '', 'usage': 'Sports', 'article_type': ''}]",6.0,6,0,[],"Voici des chaussures de sport pour homme idéales pour la course :
+
+- **ID 25479** : Chaussures de sport blanches pour homme, parfaites pour le running avec un look épuré.
+- **ID 43241** : Modèle gris pour homme, conçu pour offrir un bon maintien pendant l'effort.
+- **ID 4473** : Chaussures de sport argentées pour homme, dynamiques et confortables.
+- **ID 8908** : Version noire pour homme, sobre et résistante pour vos entraînements.
+- **ID 1827** : Chaussures de sport blanches pour homme, idéales pour la course quotidienne.
+- **ID 42142** : Autre modèle blanc pour homme, léger et performant.
+
+*Note : Les prix, les tailles et les stocks ne sont pas disponibles.*",True
+"Je veux une montre pour homme, plutôt formelle","{'article_type': 'Watches', 'gender': 'Men'}",True,1,"[{'query': 'formal watch', 'gender': 'Men', 'colour': '', 'usage': 'Formal', 'article_type': 'Watches'}]",5.0,6,0,[],"Voici plusieurs modèles de montres formelles pour homme :
+
+1. **Montre ID 36803** : Un modèle élégant avec un bracelet argenté, idéal pour une tenue habillée.
+2. **Montre ID 46450** : Une montre classique et raffinée en argenté, parfaite pour le bureau ou les grandes occasions.
+3. **Montre ID 56673** : Un design sophistiqué aux finitions argentées pour un style formel impeccable.
+4. **Montre ID 33907** : Une montre élégante argentée au look intemporel.
+5. **Montre ID 29749** : Un modèle chic avec un bracelet en cuir marron et un boîtier classique.
+6. **Montre ID 31829** : Une montre élégante avec un bracelet noir, sobre et distinguée.
+
+*(Note : Les prix, les tailles et les stocks ne sont pas disponibles dans notre catalogue.)*",True
+Des t-shirts noirs pour homme,"{'article_type': 'Tshirts', 'colour': 'black', 'gender': 'Men'}",True,1,"[{'query': 'black t-shirt men', 'gender': 'Men', 'colour': 'black', 'usage': '', 'article_type': 'Tshirts'}]",4.0,4,0,[],"Voici quelques t-shirts noirs pour homme qui pourraient vous plaire :
+
+* **ID 49963** : Un t-shirt noir classique et confortable pour un usage quotidien (casual).
+* **ID 6946** : Un autre modèle décontracté, idéal pour vos tenues de tous les jours.
+* **ID 42103** : Un t-shirt noir conçu pour le sport, respirant et pratique.
+* **ID 28537** : Un autre t-shirt sportif noir, parfait pour vos entraînements.",True
+Un sac à main pour femme,"{'article_type': 'Handbags', 'gender': 'Women'}",True,1,"[{'query': 'handbag for women', 'gender': 'Women', 'colour': '', 'usage': '', 'article_type': 'Handbags'}]",6.0,6,0,[],"Voici quelques sacs à main pour femme disponibles dans notre boutique :
+
+* **ID 28445** : Un sac à main rose, idéal pour un look décontracté et coloré.
+* **ID 14883** : Un élégant sac à main marron, parfait pour un usage quotidien.
+* **ID 37002** : Un autre modèle marron polyvalent et tendance.
+* **ID 26433** : Un sac à main noir classique, facile à assortir.
+* **ID 9585** : Un sac à main noir au design intemporel.
+* **ID 47393** : Un sac à main gris moderne et discret.
+
+*Note : Les informations sur les prix, les tailles et les stocks ne sont pas disponibles.* N'hésitez pas à me dire si vous préférez une couleur particulière !",True
+Des talons noirs pour femme,"{'article_type': 'Heels', 'colour': 'black', 'gender': 'Women'}",True,1,"[{'query': 'black heels for women', 'gender': 'Women', 'colour': 'black', 'usage': '', 'article_type': 'Heels'}]",6.0,6,0,[],"Voici quelques talons noirs pour femme disponibles dans notre catalogue :
+
+1. **ID 2874** : Talons noirs parfaits pour un style casual et élégant au quotidien.
+2. **ID 22266** : Élégants talons noirs adaptés pour des occasions formelles.
+3. **ID 21042** : Des talons noirs chics et classiques, parfaits pour vos tenues habillées.
+4. **ID 39584** : Talons noirs sophistiqués pour compléter un look formel.
+5. **ID 43933** : Une paire de talons noirs élégante idéale pour les grandes occasions.
+6. **ID 39601** : Talons noirs au design soigné pour un style formel raffiné.
+
+*Note : Les prix, tailles et disponibilités ne sont pas indiqués dans notre catalogue.*",True
+Une chemise blanche pour homme,"{'article_type': 'Shirts', 'colour': 'white', 'gender': 'Men'}",True,2,"[{'query': 'white shirt for men', 'gender': 'Men', 'colour': 'white', 'usage': 'Casual', 'article_type': 'Shirts'}, {'query': 'white shirt', 'gender': 'Men', 'colour': 'white', 'usage': '', 'article_type': 'Shirts'}]",2.0,4,0,[],"Voici quelques chemises blanches pour homme disponibles dans notre catalogue :
+
+1. **ID 14715** - Élégante chemise blanche classique, idéale pour le bureau ou les occasions formelles.
+2. **ID 13661** - Chemise blanche pour homme au design soigné et intemporel.
+3. **ID 17564** - Chemise blanche formelle, parfaite avec un costume.
+4. **ID 17550** - Autre modèle de chemise blanche pour homme, chic et polyvalente.
+
+*(Note : les informations sur les prix, les tailles et les stocks ne sont malheureusement pas disponibles.)*",True
+Des sandales pour femme,"{'article_type': 'Sandals', 'gender': 'Women'}",True,1,"[{'query': 'women sandals', 'gender': 'Women', 'colour': '', 'usage': '', 'article_type': 'Sandals'}]",0.0,6,0,[],"Voici de jolies sandales pour femme disponibles dans notre catalogue :
+
+1. **ID 14451** - Sandales noires décontractées, parfaites pour un usage quotidien.
+2. **ID 20278** - Sandales noires confortables et polyvalentes.
+3. **ID 59052** - Sandales marron au style classique et naturel.
+4. **ID 55648** - Sandales bleues pour une touche de couleur estivale.
+5. **ID 45378** - Sandales noires élégantes pour vos sorties.
+6. **ID 42717** - Sandales noires simples et faciles à associer.
+
+*Note : Les informations concernant les prix, les tailles et les stocks ne sont malheureusement pas disponibles.*",False
+Un portefeuille marron pour homme,"{'article_type': 'Wallets', 'colour': 'brown', 'gender': 'Men'}",True,1,"[{'query': 'brown wallet for men', 'gender': 'Men', 'colour': 'brown', 'usage': 'Casual', 'article_type': 'Wallets'}]",6.0,6,0,[],"Voici quelques options de portefeuilles marron pour homme :
+
+1. **Portefeuille ID 32602** - Un portefeuille marron élégant et pratique pour un usage quotidien.
+2. **Portefeuille ID 30161** - Un design classique et intemporel en cuir marron.
+3. **Portefeuille ID 23684** - Compact et fonctionnel, parfait pour les hommes.
+4. **Portefeuille ID 38303** - Un modèle stylé avec de multiples compartiments.
+5. **Portefeuille ID 27772** - Un portefeuille décontracté de couleur marron.
+6. **Portefeuille ID 27779** - Un accessoire robuste et élégant.
+
+*(Note : Les prix, tailles et disponibilités ne sont pas disponibles.)*",True
+Une kurta pour femme,"{'article_type': 'Kurtas', 'gender': 'Women'}",True,1,"[{'query': 'kurta for women', 'gender': 'Women', 'colour': '', 'usage': '', 'article_type': 'Kurtas'}]",6.0,6,0,[],"Voici quelques kurtas pour femme disponibles dans notre catalogue :
+
+1. **ID 58658** – Une élégante kurta verte de style ethnique.
+2. **ID 59382** – Une belle kurta bleue, parfaite pour les occasions ethniques.
+3. **ID 52100** – Une kurta rose au design traditionnel.
+4. **ID 39173** – Une kurta rouge éclatante de style ethnique.
+5. **ID 58645** – Une kurta blanche simple et raffinée.
+6. **ID 22063** – Une kurta grise au look chic et traditionnel.
+
+*(Note : Je n'ai pas d'informations sur les prix, les tailles ou les stocks.)* 
+
+Souhaitez-vous filtrer par couleur ou par style en particulier ?",True
+أريد حذاء رياضي أسود للرجال,"{'article_type': 'Sports Shoes', 'colour': 'black', 'gender': 'Men'}",True,1,"[{'query': 'black sports shoes for men', 'gender': 'Men', 'colour': 'black', 'usage': 'Sports', 'article_type': 'Sports Shoes'}]",2.0,6,0,[],"إليك بعض خيارات الأحذية الرياضية السوداء للرجال المتوفرة في المتجر:
+
+1. **معرف المنتَج (ID: 6450)**: حذاء رياضي أسود أنيق ومريح ومناسب للتمارين اليومية.
+2. **معرف المنتَج (ID: 35699)**: حذاء رياضي أسود بتصميم عملي ومناسب للأنشطة الرياضية المختلفة.
+3. **معرف المنتَج (ID: 23930)**: حذاء رياضي أسود بخامات مريحة لدعم القدم أثناء الجري أو المشي.
+4. **معرف المنتَج (ID: 39340)**: حذاء رياضي أسود عصري يجمع بين الأداء المتميز والشكل الجذاب.
+5. **معرف المنتَج (ID: 5371)**: حذاء رياضي بلون فحمي داكن مريح للاستخدام الرياضي اليومي.
+6. **معرف المنتَج (ID: 34829)**: حذاء رياضي أسود خفيف الوزن ومناسب لمختلف التمارين.
+
+ملاحظة: الأسعار، المقاسات، ومدى توفر المخزون غير متوفرة في النظام. إذا كنت ترغب في رؤية تفاصيل إضافية عن أي منتج، أخبرني برقم المعرف الخاص به (ID)!",False
+أبحث عن حقيبة يد للنساء,"{'article_type': 'Handbags', 'gender': 'Women'}",True,1,"[{'query': 'handbag for women', 'gender': 'Women', 'colour': '', 'usage': '', 'article_type': 'Handbags'}]",6.0,6,0,[],"إليك بعض خيارات حقائب اليد النسائية المتاحة في المتجر:
+
+1. **حقيبة يد لون وردي** (رقم المنتج: **28445**) - تصميم كاجوال أنيق وجذاب باللون الوردي لإطلالة يومية مميزة.
+2. **حقيبة يد لون بني** (رقم المنتج: **14883**) - حقيبة كلاسيكية عملية باللون البني تناسب مختلف الأوقات.
+3. **حقيبة يد لون بني** (رقم المنتج: **37002**) - خيار أنيق آخر باللون البني بتصميم عملي ومريح.
+4. **حقيبة يد لون أسود** (رقم المنتج: **26433**) - حقيبة سوداء أنيقة تلائم معظم الإطلالات والمناسبات اليومية.
+5. **حقيبة يد لون أسود** (رقم المنتج: **9585**) - تصميم كاجوال باللون الأسود الكلاسيكي لمظهر عصري وبسيط.
+6. **حقيبة يد لون رمادي** (رقم المنتج: **47393**) - حقيبة عملية باللون الرمادي العصري للاستخدام اليومي.
+
+*(ملاحظة: الأسعار، المقاسات، ومدى توفر المخزون غير متوفرة لدينا).* هل تبحثين عن لون أو تصميم معين؟",True
+How much is the cheapest shirt?,{'tricky': 'price'},False,0,[],,0,0,[],"The catalog does not have pricing information, so I cannot tell you which shirt is the cheapest. However, if you are looking for shirts to buy, I can help you find some great styles! Would you like me to show you some shirts?",True
+I need a ski jacket,{'tricky': 'not in catalog'},True,1,"[{'query': 'ski jacket', 'gender': '', 'colour': '', 'usage': '', 'article_type': ''}]",,0,0,[],"We don't have ski jackets in our current catalog, but we do have a variety of sports and casual gear. Would you like to check out some sports backpacks or casual jackets instead?",True
