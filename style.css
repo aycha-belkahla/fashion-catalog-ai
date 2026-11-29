@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+/* ---------- page: deep blue background with soft violet / pink / cyan glows ---------- */
+.stApp, .stApp p, .stApp li, .stApp label, .stApp button, .stApp input, .stApp textarea,
+.stApp h1, .stApp h2, .stApp h3, .stApp h4, .stApp [data-baseweb="tab"] { font-family: 'Outfit', sans-serif; }
+.stApp {
+  background:
+    radial-gradient(900px 520px at 50% 34%, rgba(236, 72, 200, .22), transparent 62%),
+    radial-gradient(700px 500px at 18% 8%, rgba(110, 90, 255, .35), transparent 60%),
+    radial-gradient(800px 600px at 88% 20%, rgba(56, 189, 248, .22), transparent 60%),
+    radial-gradient(900px 700px at 70% 100%, rgba(139, 92, 246, .30), transparent 60%),
+    linear-gradient(160deg, #0B1236 0%, #141B4D 45%, #1C1550 100%);
+  background-attachment: fixed;
+}
+[data-testid="stHeader"] { background: transparent; }
+.block-container { max-width: 1120px; padding-top: 2.2rem; }
+
+/* ---------- hero ---------- */
+.hero { text-align: center; margin: 1.2rem 0 1.6rem; }
+.hero .badge {
+  display: inline-block; padding: .35rem .9rem; border-radius: 999px; font-size: .8rem;
+  color: #DCD6FF; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18);
+  backdrop-filter: blur(10px);
+}
+.hero h1 {
+  font-size: 3.1rem; font-weight: 700; line-height: 1.1; margin: .8rem 0 .5rem; padding: 0;
+  background: linear-gradient(90deg, #F472D0 0%, #A78BFA 50%, #67E8F9 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.hero p { color: #C9D2F5; font-size: 1.08rem; margin: 0; }
+
+/* ---------- glass cards (st.container(border=True)) ---------- */
+[data-testid="stVerticalBlockBorderWrapper"]:has(> div > [data-testid="stVerticalBlock"]),
+div[data-testid="stVerticalBlockBorderWrapper"][class*="border"] {
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.16) !important;
+  border-radius: 24px !important;
+  backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 20px 60px rgba(5, 8, 40, .45), inset 0 1px 0 rgba(255,255,255,.12);
+}
+
+/* ---------- tabs like photo 1: plain labels, underline on the active one ---------- */
+.stTabs [data-baseweb="tab-list"] { gap: 2rem; border-bottom: 1px solid rgba(255,255,255,.10); }
+.stTabs [data-baseweb="tab"] {
+  background: transparent; color: #9AA6D6; font-weight: 500; font-size: 1rem; padding: .6rem .2rem;
+}
+.stTabs [aria-selected="true"] { color: #FFFFFF !important; }
+.stTabs [data-baseweb="tab-highlight"] {
+  background: linear-gradient(90deg, #F472D0, #A78BFA, #67E8F9); height: 3px; border-radius: 3px;
+}
+.stTabs [data-baseweb="tab-border"] { display: none; }
+
+/* ---------- inputs: small glass fields ---------- */
+[data-baseweb="input"], [data-baseweb="select"] > div, [data-baseweb="textarea"],
+[data-testid="stFileUploaderDropzone"], [data-testid="stChatInput"] > div {
+  background: rgba(255,255,255,.07) !important;
+  border: 1px solid rgba(255,255,255,.16) !important;
+  border-radius: 14px !important;
+}
+[data-baseweb="input"] input, [data-baseweb="textarea"] textarea { background: transparent !important; }
+label, [data-testid="stWidgetLabel"] p { color: #AEB8E6 !important; font-size: .85rem !important; }
+
+/* ---------- buttons: violet -> blue gradient pills ---------- */
+.stButton > button, [data-testid="stFormSubmitButton"] > button {
+  border-radius: 999px; border: 1px solid rgba(255,255,255,.22);
+  background: rgba(255,255,255,.08); color: #EAF0FF; font-weight: 500;
+  transition: all .15s ease;
+}
+.stButton > button:hover, [data-testid="stFormSubmitButton"] > button:hover {
+  border-color: #A78BFA; color: #fff; transform: translateY(-1px);
+}
+.stButton > button[kind="primary"], [data-testid="stFormSubmitButton"] > button[kind="primaryFormSubmit"],
+[data-testid="stBaseButton-primary"], [data-testid="stBaseButton-primaryFormSubmit"] {
+  background: linear-gradient(90deg, #8B5CF6 0%, #6366F1 50%, #38BDF8 100%) !important;
+  border: none !important; color: #fff !important;
+  box-shadow: 0 8px 24px rgba(124, 92, 255, .45);
+}
+
+/* ---------- product cards ---------- */
+.grid { display: grid; gap: 14px; }
+.card {
+  background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14);
+  border-radius: 18px; padding: 10px; backdrop-filter: blur(12px);
+  transition: transform .15s ease, border-color .15s ease;
+}
+.card:hover { transform: translateY(-3px); border-color: rgba(167,139,250,.7); }
+.card .img { background: #fff; border-radius: 12px; aspect-ratio: 3 / 4; display: flex;
+  align-items: center; justify-content: center; overflow: hidden; }
+.card img { width: 100%; height: 100%; object-fit: contain; }
+.card .id { color: #8F9BD0; font-size: .72rem; margin: .45rem 0 .25rem; }
+.card .name { color: #fff; font-size: .9rem; font-weight: 600; margin-bottom: .35rem; }
+.chip {
+  display: inline-block; padding: .12rem .55rem; margin: 0 .25rem .25rem 0; border-radius: 999px;
+  font-size: .7rem; color: #E9E4FF; background: rgba(167,139,250,.18); border: 1px solid rgba(167,139,250,.35);
+}
+.chip.cyan { background: rgba(103,232,249,.14); border-color: rgba(103,232,249,.35); color: #D5FAFF; }
+.chip.pink { background: rgba(244,114,208,.16); border-color: rgba(244,114,208,.38); color: #FFE0F6; }
+
+.how { color: #AEB8E6; font-size: .88rem; margin: .2rem 0 1rem; }
+.seen { margin: .2rem 0 .8rem; color: #C9D2F5; font-size: .9rem; }
+
+/* ---------- chat ---------- */
+[data-testid="stChatMessage"] {
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 16px;
+}
+
+/* ---------- sidebar ---------- */
+[data-testid="stSidebar"] {
+  background: rgba(14, 20, 60, .65); backdrop-filter: blur(18px);
+  border-right: 1px solid rgba(255,255,255,.10);
+}
+[data-testid="stSidebar"] a { color: #C4B5FD; }
+
+/* ---------- tables + images in Results ---------- */
+[data-testid="stDataFrame"], [data-testid="stTable"] { border-radius: 14px; overflow: hidden; }
+[data-testid="stImage"] img { border-radius: 14px; }
+.foot { text-align: center; color: #8F9BD0; font-size: .8rem; margin-top: 1.5rem; }

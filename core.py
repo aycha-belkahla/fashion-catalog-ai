@@ -69,6 +69,10 @@ COLOURS = sorted(set(COLOUR_FAMILY.values()))
 USAGES = sorted(tags["usage"].dropna().unique())
 TYPES = sorted(tags["article_type"].dropna().unique())
 
+# one catalog photo per type, for the "try a sample" buttons
+SAMPLE_IDS = {t: tags.index[tags["article_type"] == t][0]
+              for t in ["Casual Shoes", "Handbags", "Watches", "Kurtas", "Sunglasses"] if t in set(tags["article_type"])}
+
 # ---------- CLIP on CPU ----------
 clip = CLIPModel.from_pretrained(CLIP_ID).eval()
 proc = CLIPProcessor.from_pretrained(CLIP_ID)
@@ -105,13 +109,13 @@ def caption(pid):
 
 
 # ---------- search ----------
-def hybrid_search(query, gender="", colour="", usage="", article_type="", k=12):
-    """Hybrid search: filter on Gemini's tags, then rank by CLIP text similarity."""
-    sims = E @ embed_texts([query])[0]
+def _rank_with_filters(qvec, gender="", colour="", usage="", article_type="", k=12, exclude=()):
+    """Rank all products by CLIP similarity to qvec, keep only those whose Gemini tags pass the filters."""
+    sims = E @ qvec
     results = []
     for i in np.argsort(-sims):
         pid = clip_ids[i]
-        if pid not in tags.index:
+        if pid not in tags.index or pid in exclude:
             continue
         t = tags.loc[pid]
         if gender and t["gender"] not in (gender, "Unisex"): continue
@@ -124,10 +128,53 @@ def hybrid_search(query, gender="", colour="", usage="", article_type="", k=12):
     return results
 
 
-def search_by_image(img, k=12):
-    """Image -> k most similar catalog products."""
-    _, idx = index.search(embed_pil(img), k)
-    return [clip_ids[i] for i in idx[0]]
+def hybrid_search(query, gender="", colour="", usage="", article_type="", k=12):
+    """Hybrid search (Day 4): filter on Gemini's tags, then rank by CLIP text similarity."""
+    return _rank_with_filters(embed_texts([query])[0], gender, colour, usage, article_type, k)
+
+
+def search_by_image(img, gender="", colour="", usage="", article_type="", k=12, exclude=()):
+    """Image -> most similar catalog products (CLIP image similarity), with optional tag filters."""
+    return _rank_with_filters(embed_pil(img)[0], gender, colour, usage, article_type, k, exclude)
+
+
+def colour_to_family(colour_text):
+    """Map Gemini's free-text colour (e.g. 'Off White', 'navy blue') to one of our colour families."""
+    if not colour_text:
+        return ""
+    c = colour_text.strip().title()
+    if c in COLOUR_FAMILY:
+        return COLOUR_FAMILY[c]
+    low = colour_text.lower()
+    for fam in COLOURS:  # e.g. 'light blue' -> 'blue'
+        if fam in low:
+            return fam
+    for name, fam in COLOUR_FAMILY.items():  # e.g. 'maroon red' -> 'red'
+        if name.lower() in low:
+            return fam
+    return ""
+
+
+def smart_image_search(img, gender="", colour="", usage="", article_type="", k=12, exclude=()):
+    """Smart photo search = hybrid search for photos.
+    1) Gemini tags the photo (type, colour, gender), 2) the tags become filters
+    (filters chosen by the user win), 3) CLIP image similarity ranks the products left.
+    If fewer than 4 products pass, the filters are relaxed (gender, then colour).
+    Returns (ids, gemini_tags, filters_used)."""
+    t = tag_image(img)
+    f = dict(article_type=article_type or t["article_type"],
+             colour=colour or colour_to_family(t["base_colour"]),
+             gender=gender or ("" if t["gender"] == "Unisex" else t["gender"]),
+             usage=usage)
+    qvec = embed_pil(img)[0]
+    ids = _rank_with_filters(qvec, **f, k=k, exclude=exclude)
+    for relax in ["gender", "colour"]:
+        if len(ids) >= 4:
+            break
+        if f[relax] and not {"gender": gender, "colour": colour}[relax]:
+            f[relax] = ""
+            ids = _rank_with_filters(qvec, **f, k=k, exclude=exclude)
+    return ids, t, f
 
 
 # ---------- Gemini ----------
