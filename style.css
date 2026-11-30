@@ -115,3 +115,12 @@ label, [data-testid="stWidgetLabel"] p { color: #AEB8E6 !important; font-size: .
 [data-testid="stDataFrame"], [data-testid="stTable"] { border-radius: 14px; overflow: hidden; }
 [data-testid="stImage"] img { border-radius: 14px; }
 .foot { text-align: center; color: #8F9BD0; font-size: .8rem; margin-top: 1.5rem; }
+
+/* ---------- sample-photo pills ---------- */
+[data-testid="stButtonGroup"] button {
+  border-radius: 999px !important; background: rgba(255,255,255,.08) !important;
+  border: 1px solid rgba(255,255,255,.20) !important; color: #EAF0FF !important;
+}
+[data-testid="stButtonGroup"] button[kind*="Active"], [data-testid="stButtonGroup"] button[aria-checked="true"] {
+  background: linear-gradient(90deg, #8B5CF6, #6366F1, #38BDF8) !important; border: none !important;
+}

@@ -133,14 +133,11 @@ with st.container(border=True):
             st.markdown('<div class="how"><b>Smart photo search:</b> Gemini reads the type, colour and gender of your photo, '
                         'these become filters, and CLIP ranks the products by visual similarity.</div>',
                         unsafe_allow_html=True)
+            pick = st.pills("Try a catalog photo, or upload your own below:", list(core.SAMPLE_IDS), key="photo_pick")
+            ss.photo_sample = core.SAMPLE_IDS[pick] if pick else None
             up_col, opt_col = st.columns([2, 3])
             with up_col:
                 up = st.file_uploader("Upload a product photo", type=["jpg", "jpeg", "png", "webp"], key="photo_up")
-                st.caption("...or try a catalog photo:")
-                s_cols = st.columns(len(core.SAMPLE_IDS))
-                for c, (name, pid) in zip(s_cols, core.SAMPLE_IDS.items()):
-                    if c.button(name.split()[-1], key=f"ps_{pid}", help=f"Use a catalog photo of {name}"):
-                        ss.photo_sample = pid
                 if up is not None:
                     ss.photo_sample = None
                 q_img = Image.open(up) if up is not None else (
@@ -200,14 +197,11 @@ with st.container(border=True):
     with tab_tag:
         st.markdown('<div class="how">Upload a product photo. Gemini fills the catalog fields and writes a short '
                     'description in English and French.</div>', unsafe_allow_html=True)
+        pick_t = st.pills("Try a catalog photo, or upload your own below:", list(core.SAMPLE_IDS), key="tag_pick")
+        ss.tag_sample = core.SAMPLE_IDS[pick_t] if pick_t else None
         left, right = st.columns(2)
         with left:
             up_t = st.file_uploader("Upload a product photo", type=["jpg", "jpeg", "png", "webp"], key="tag_up")
-            st.caption("...or try a catalog photo:")
-            t_cols = st.columns(len(core.SAMPLE_IDS))
-            for c, (name, pid) in zip(t_cols, core.SAMPLE_IDS.items()):
-                if c.button(name.split()[-1], key=f"ts_{pid}", help=f"Use a catalog photo of {name}"):
-                    ss.tag_sample = pid
             if up_t is not None:
                 ss.tag_sample = None
             t_img = Image.open(up_t) if up_t is not None else (sample_image(ss.tag_sample) if ss.tag_sample else None)
